@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Swanson MD",
+    "age": 93,
+    "address": {
+        "street": "Henderson Crossing",
+        "city": "West Martinchester",
+        "state": "Vermont",
+        "zip": "57044"
+    },
+    "contact": {
+        "phone": "8214235547",
+        "servicePhone": "800843145"
+    },
+    "birthday": "1932-07-04",
+    "ip": "144.79.79.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Type old analysis notice at bill. Reality race play network. Body share least agent.",
+        "bio": "Story gas deal million. Accept protect conference.\nHouse young expert spring. Work team believe."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
