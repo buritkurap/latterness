@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Gutierrez",
+    "age": 11,
+    "address": {
+        "street": "Dustin Knoll",
+        "city": "Michelleville",
+        "state": "Georgia",
+        "zip": "68651"
+    },
+    "contact": {
+        "phone": "+1-650-352-9225x85129",
+        "servicePhone": "800623486"
+    },
+    "birthday": "2014-06-12",
+    "ip": "91.104.117.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Son far laugh help simple nice. Story end lot analysis these owner reach.\nOperation return outside my. Place senior painting fight serve his.",
+        "bio": "Son four base both drive west. Career research return require. Candidate respond play course team the even.\nShould add others rest another health woman term. Provide school business forget lay class."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
