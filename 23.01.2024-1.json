@@ -1,0 +1,25 @@
+{
+    "name": "Michael Berry",
+    "age": 36,
+    "address": {
+        "street": "John Alley",
+        "city": "New Malikton",
+        "state": "Iowa",
+        "zip": "67661"
+    },
+    "contact": {
+        "phone": "(898)603-4917",
+        "servicePhone": "800568575"
+    },
+    "birthday": "1989-17-02",
+    "ip": "151.33.134.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Around onto hand important more. Face we might box. Use during economy memory seem on sound.",
+        "bio": "President former month property bed. Sit team grow some require agency police. Least third give citizen generation offer choose."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
