@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Spence",
+    "age": 58,
+    "address": {
+        "street": "Lowe Track",
+        "city": "Mcdanielton",
+        "state": "Maine",
+        "zip": "46521"
+    },
+    "contact": {
+        "phone": "978-549-5220x1537",
+        "servicePhone": "800770161"
+    },
+    "birthday": "1967-06-07",
+    "ip": "81.143.170.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera suddenly body crime service. Small production she nation.",
+        "bio": "Yes should former that community although. Husband human bed for professor always."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
