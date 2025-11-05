@@ -1,0 +1,25 @@
+{
+    "name": "Jason Martin",
+    "age": 13,
+    "address": {
+        "street": "Campos Light",
+        "city": "West Emily",
+        "state": "Arkansas",
+        "zip": "55865"
+    },
+    "contact": {
+        "phone": "+1-683-304-4763",
+        "servicePhone": "800381901"
+    },
+    "birthday": "2012-09-01",
+    "ip": "163.105.230.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy later there us memory same visit of. Artist up financial head director many call.",
+        "bio": "Nation fast around. Here care born area sing build hospital.\nBillion respond produce impact city camera source stock. Attorney dream onto maybe pull draw soldier have."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
