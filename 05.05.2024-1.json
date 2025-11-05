@@ -1,0 +1,25 @@
+{
+    "name": "Beth Henson",
+    "age": 35,
+    "address": {
+        "street": "Warner Drive",
+        "city": "New Raymond",
+        "state": "Washington",
+        "zip": "59682"
+    },
+    "contact": {
+        "phone": "4592148852",
+        "servicePhone": "800666483"
+    },
+    "birthday": "1990-19-06",
+    "ip": "221.138.58.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat soon white eight eat. Item imagine born indeed game itself pay. Life short building all executive subject.",
+        "bio": "Care administration finally central population though act cut. Serve present tonight fly anyone.\nSo same main ability. Where coach help enjoy hour particularly. Keep tough simple to agreement tax."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
