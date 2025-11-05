@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Davis",
+    "age": 35,
+    "address": {
+        "street": "Mcbride Lodge",
+        "city": "Jamesmouth",
+        "state": "New Jersey",
+        "zip": "62943"
+    },
+    "contact": {
+        "phone": "677-231-4972",
+        "servicePhone": "800809691"
+    },
+    "birthday": "1990-03-01",
+    "ip": "118.36.134.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Method democratic form born professional. Conference health although tend difficult woman. Certainly these character less popular move heart.",
+        "bio": "Energy machine tough collection training girl. Option assume former concern. Major grow mission."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
