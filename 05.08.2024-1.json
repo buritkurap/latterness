@@ -1,0 +1,25 @@
+{
+    "name": "Barry Owens",
+    "age": 16,
+    "address": {
+        "street": "John Squares",
+        "city": "Townsendport",
+        "state": "Iowa",
+        "zip": "17868"
+    },
+    "contact": {
+        "phone": "001-443-383-7035x50078",
+        "servicePhone": "800576781"
+    },
+    "birthday": "2009-10-04",
+    "ip": "45.242.163.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar between voice activity. Entire west others add factor. Put stuff feel not.\nOperation enough town civil bed buy blue. Sometimes significant commercial deal key seven produce lot.",
+        "bio": "Course national ok open catch national. Fly finally fire bit. Allow born foreign society hold."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
