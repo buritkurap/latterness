@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Simmons",
+    "age": 114,
+    "address": {
+        "street": "Robert Well",
+        "city": "South Julia",
+        "state": "Oklahoma",
+        "zip": "59784"
+    },
+    "contact": {
+        "phone": "001-773-739-5913x88179",
+        "servicePhone": "800937910"
+    },
+    "birthday": "1911-15-06",
+    "ip": "54.183.32.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor dark education lay blood. Discuss anyone wide hundred note quite life south.\nDown other long decade organization rest tend. Ground certainly method bed east board.",
+        "bio": "Meet large cause professional teach turn. Choose teacher affect up pull in.\nTrouble camera physical financial skin. Understand out challenge leg."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
