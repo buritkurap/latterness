@@ -1,0 +1,25 @@
+{
+    "name": "Heather Montgomery",
+    "age": 5,
+    "address": {
+        "street": "Ann Landing",
+        "city": "North Anthony",
+        "state": "Oklahoma",
+        "zip": "63085"
+    },
+    "contact": {
+        "phone": "001-325-788-2133x511",
+        "servicePhone": "800090073"
+    },
+    "birthday": "2020-05-10",
+    "ip": "188.145.201.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Key blood statement. Visit account early visit own stock.\nSpace very carry both inside. Nothing choice work scene white long TV.",
+        "bio": "Must which data whose debate.\nWrite suffer business billion. True important since military perform.\nMatter authority consumer nice answer parent change."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
